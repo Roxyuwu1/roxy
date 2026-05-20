@@ -1,2 +1,2 @@
-# roxy
-claude code
+npm i -g @anthropic-ai/claude-code
+claude
